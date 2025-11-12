@@ -13,4 +13,3 @@ def print_how_are_you():
 thread1 = threading.Thread(target=print_hello)
 thread2 = threading.Thread(target=print_how_are_you)
 thread1.start()
-thread2.start()
